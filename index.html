@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helper4U — Maid & Nanny Service Management Platform</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Helper4U is a centralized web-based platform that connects households with verified domestic helpers including maids, babysitters, and nannies. Book hourly, monthly, or yearly plans today.">
+  <meta name="keywords" content="maid service, nanny booking, babysitter hiring, domestic helpers verification, household cleaning, child care subscription">
+  <meta name="author" content="Helper4U Team">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏠</text></svg>">
+
+  <!-- Design System & Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Initial Loading Splash Screen -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-logo">🏠</div>
+    <div class="splash-loader"></div>
+  </div>
+
+  <!-- Root App Shell -->
+  <div id="app">
+    <!-- Top Navigation Bar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Routed Main Content Container -->
+    <div id="page-content" class="page-content"></div>
+  </div>
+
+  <!-- ============================================
+       SCRIPTS (Global Dependency Load Order)
+       ============================================ -->
+
+  <!-- Core JavaScript Libraries -->
+  <script src="js/data.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/auth.js"></script>
+
+  <!-- Reusable Components -->
+  <script src="js/components/toast.js"></script>
+  <script src="js/components/modal.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/helperCard.js"></script>
+  <script src="js/components/bookingCard.js"></script>
+
+  <!-- Page Route Modules -->
+  <script src="js/pages/landing.js"></script>
+  <script src="js/pages/login.js"></script>
+  <script src="js/pages/register.js"></script>
+  <script src="js/pages/userDashboard.js"></script>
+  <script src="js/pages/browseHelpers.js"></script>
+  <script src="js/pages/helperProfile.js"></script>
+  <script src="js/pages/booking.js"></script>
+  <script src="js/pages/myBookings.js"></script>
+  <script src="js/pages/helperDashboard.js"></script>
+  <script src="js/pages/helperJobs.js"></script>
+  <script src="js/pages/helperAvailability.js"></script>
+  <script src="js/pages/adminDashboard.js"></script>
+  <script src="js/pages/adminHelpers.js"></script>
+  <script src="js/pages/adminBookings.js"></script>
+  <script src="js/pages/adminUsers.js"></script>
+  <script src="js/pages/adminComplaints.js"></script>
+  <script src="js/pages/notFound.js"></script>
+
+  <!-- Main Bootstrapper -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
